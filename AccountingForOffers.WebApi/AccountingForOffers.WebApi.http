@@ -1,0 +1,6 @@
+@AccountingForOffers.WebApi_HostAddress = http://localhost:5224
+
+GET {{AccountingForOffers.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
