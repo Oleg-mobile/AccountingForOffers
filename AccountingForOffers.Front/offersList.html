@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Список офферов</title>
+		<!-- Подключение стилей CSS -->
+		<link
+			rel="stylesheet"
+			href="css/offersList_style.css"
+		/>
+	</head>
+	<body>
+		<!-- Список популярных поставщиков -->
+		<ul id="supplierList"></ul>
+
+		<!-- Форма добавления контактов -->
+		<form id="addOfferForm">
+			<input
+				type="text"
+				id="markInput"
+				placeholder="Марка"
+				required
+			/>
+			<input
+				type="text"
+				id="modelInput"
+				placeholder="Модель"
+				required
+			/>
+			<input
+				type="number"
+				step="1"
+				id="supplierInput"
+				placeholder="Id поставщика"
+				required
+			/>
+			<button
+				class="btn"
+				type="submit"
+				id="add"
+			>
+				Добавить
+			</button>
+		</form>
+		<!-- Форма поиска контактов -->
+		<form id="searchOfferForm">
+			<input
+				type="text"
+				id="searchInput"
+				placeholder="Введите строку для поиска"
+			/>
+			<button
+				class="btn"
+				type="submit"
+				id="find"
+			>
+				Поиск
+			</button>
+		</form>
+
+		<!-- Список контактов -->
+		<ul id="offerList"></ul>
+		<span id="offersCount"></span>
+
+		<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+		<script
+			src="js/offersList_script.js"
+			type="module"
+		></script>
+	</body>
+</html>
